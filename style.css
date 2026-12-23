@@ -1,0 +1,28 @@
+button {
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    gap: 50px;
+}
+
+.container > * {
+    border: 2px solid rgb(33, 33, 33);
+    border-radius: 0 0 10px 10px;
+    border-top: none;
+    width: 50px;
+    height: 80px;
+}
+
+.coffee {
+    background-color: #6F4E37;
+}
+
+.tea {
+    background-color: #d7be82;
+}
+
+.empty {
+    background-color: white;
+}
